@@ -137,7 +137,7 @@ export default function Portfolio() {
 
           {/* 3D ASCII Header */}
           <div className="relative mx-auto h-[150px] w-full max-w-3xl sm:h-[190px]">
-            <ASCIIText text="ANISH.DEV" enableWaves={true} asciiFontSize={7} />
+            <ASCIIText text="ANISH.DEV"  asciiFontSize={7} />
           </div>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-emerald-100/75 sm:text-base">
