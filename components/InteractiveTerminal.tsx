@@ -142,7 +142,7 @@ export default function InteractiveTerminal({
           onChange={(e) => setInput(e.target.value)}
           placeholder="Type 'help', 'projects', 'skills'..."
           aria-label="Terminal command input"
-          className="w-full bg-transparent text-emerald-100 placeholder-emerald-500/40 focus:outline-none"
+          className="w-full bg-transparent text-base text-emerald-100 placeholder-emerald-500/40 focus:outline-none sm:text-xs"
         />
       </form>
 
